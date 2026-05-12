@@ -1,0 +1,1 @@
+Open index.html to preview. Click the full leaderboard buttons to expand/collapse both leaderboards.
